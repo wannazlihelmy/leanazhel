@@ -145,7 +145,58 @@
       font-size: 0.9rem !important;
     }
 
-    .footer {
+    .org-chart {
+      text-align: center;
+      padding: 3rem 1rem;
+    }
+    .org-node {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      background: var(--secondary);
+      padding: 2rem 1rem;
+      margin: 2rem auto;
+      position: relative;
+      transition: transform 0.3s ease;
+    }
+    .org-node:hover {
+      transform: translateY(-10px);
+    }
+    .org-node.executive {
+      width: 200px;
+      height: 200px;
+      background: var(--accent);
+      margin-top: 3rem;
+    }
+    .org-name {
+      color: var(--primary-dark);
+      font-size: 1.2rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+    }
+    .org-title {
+      color: var(--light);
+      font-size: 0.9rem;
+    }
+    .org-connector {
+      position: absolute;
+      height: 4px;
+      background: var(--secondary);
+      width: 100%;
+    }
+    .org-connector.top { top: 0; left: 50%; margin-left: -2px; }
+    .org-connector.bottom { bottom: 0; left: 50%; margin-left: -2px; }
+    .org-connector.right { right: 0; top: 50%; margin-top: -2px; width: 4px; height: 100%; }
+    .org-connector.left { left: 0; top: 50%; margin-top: -2px; width: 4px; height: 100%; }
+    .org-connector.right.top { right: 100%; top: 0; width: 20px; height: 4px; }
+    .org-connector.right.bottom { right: 100%; bottom: 0; width: 20px; height: 4px; }
+    .org-connector.left.top { left: 100%; top: 0; width: 20px; height: 4px; }
+    .org-connector.left.bottom { left: 100%; bottom: 0; width: 20px; height: 4px; }
+
+    .section-org h2 {
+      text-align: center;
+      margin-bottom: 3rem;
+    }
       background: var(--primary-dark);
       padding: 2rem 0;
       margin-top: 4rem;
@@ -371,6 +422,24 @@
     </div>
   </section>
 
+  <!-- Organization Chart Section -->
+  <section class="section" id="organization" style="background-color: var(--primary);">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-8 mx-auto">
+          <h2 class="section-title" style="color: var(--accent); text-align: center; margin-bottom: 3rem;"><i class="fas fa-shield-alt me-2"></i>Organization & Structure</h2>
+          <div class="org-chart">
+            <img src="images/org-chart.png" alt="Organization Chart" style="width:100%; height:auto; border-radius: 8px;">
+           
+            <div class="org-connector bottom"></div>
+         
+              <div class="org-connector left bottom"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
   <!-- Contact Section -->
   <section class="section" id="contact" style="background-color: var(--primary-dark);">
     <div class="container">
